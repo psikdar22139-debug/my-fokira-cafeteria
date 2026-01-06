@@ -1,0 +1,10 @@
+
+.menu{
+    margin: 50px;
+    border: 100px;
+    display: flex;
+    padding:0;
+    border-radius: 20px;
+    border-color: black;
+
+}
